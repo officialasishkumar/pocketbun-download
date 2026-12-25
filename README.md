@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/lockup-tagline-on-dark.png" />
+    <img src="brand/lockup-tagline.png" alt="Pocketbun: little friends for your desktop" width="430" />
+  </picture>
+</p>
+
 # Pocketbun for Windows
 
 Little friends for your desktop: tiny 3D pals and pets that keep you company, dance when your
@@ -27,4 +34,4 @@ with the text in that file:
 Get-FileHash .\Pocketbun-Setup.exe -Algorithm SHA256
 ```
 
-This repository only holds the installers. The Mac version is on its way.
+This repository only holds the installers (and the logo above). The Mac version is on its way.
